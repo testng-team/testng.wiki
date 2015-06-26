@@ -8,3 +8,6 @@ Can anyone provide links to a road map for TestNG, and some release notes or fea
 # Support us
 * [OpenHUB](https://www.openhub.net/p/testng)
 * [Bountysource](https://www.bountysource.com/teams/testng)
+
+# Manage issues
+* [HuBoard](https://huboard.com/cbeust/testng)
