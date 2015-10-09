@@ -1,24 +1,41 @@
-# Reporters 
+# Integrations
+
+## Build tools
+
+* Jenkins: [testng-plugin-plugin](https://github.com/jenkinsci/testng-plugin-plugin)
+* Maven: [maven-surefire](https://github.com/apache/maven-surefire/)
+* Gradle: [Test:useTestNG()](https://docs.gradle.org/current/dsl/org.gradle.api.tasks.testing.Test.html#org.gradle.api.tasks.testing.Test:useTestNG())
+* Kobalt: [test task...](http://beust.com/kobalt/plug-ins/index.html)
+* Ant: [testngtasks](http://testng.org/doc/ant.html)
+
+## IDE
+
+* Eclipse: [testng-eclipse](https://github.com/cbeust/testng-eclipse)
+* IntelliJ IDEA: [Testing Frameworks](http://www.jetbrains.com/idea/help/testing-frameworks.html)
+
+# Extensions
+
+## Reporters 
 
 * pdf: [pdfngreport](https://github.com/uttesh/pdfngreport)
 * html: [reportng](https://github.com/dwdyer/reportng)
 * html/selenium: [extentreports](https://github.com/anshooarora/extentreports)
 
-# Data provider extension
+## Data provider extension
 
 * csv/json: [test-data-provider](https://github.com/superproxy/test-data-provider)
 
-# Testing on Android?
+## Testing on Android?
 
 * [android-testng](https://github.com/LemonadeLabInc/android-testng)
 
-# Assertions libraries
+## Assertions libraries
 
 * [AssertJ](https://joel-costigliola.github.io/assertj)
 
-# Use Selenium?
+## Use Selenium?
 
 * Try [Fluentlenium](http://fluentlenium.org/)
 
-# And maybe more
+# And maybe more...
 On [OpenHUB](https://www.openhub.net/tags/testng).
