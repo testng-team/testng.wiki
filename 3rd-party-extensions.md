@@ -12,6 +12,7 @@
 
 * Eclipse: [testng-eclipse](https://github.com/cbeust/testng-eclipse)
 * IntelliJ IDEA: [Testing Frameworks](http://www.jetbrains.com/idea/help/testing-frameworks.html)
+* Netbeans: [Testing](http://wiki.netbeans.org/TestNG)
 
 # Extensions
 
