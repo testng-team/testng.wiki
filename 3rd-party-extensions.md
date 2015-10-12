@@ -14,6 +14,11 @@
 * IntelliJ IDEA: [Testing Frameworks](http://www.jetbrains.com/idea/help/testing-frameworks.html)
 * Netbeans: [Testing](http://wiki.netbeans.org/TestNG)
 
+## Frameworks
+
+* Spring: [spring-test](http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/#testcontext-support-classes-testng)
+* Arquillian: [arquillian-testng-container](http://arquillian.org/modules/core-platform/)
+
 # Extensions
 
 ## Reporters 
