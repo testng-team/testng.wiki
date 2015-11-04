@@ -40,6 +40,11 @@
 
 * [AssertJ](https://joel-costigliola.github.io/assertj)
 
+## Need mocks?
+
+* [Mockito](http://mockito.org)
+* [PowerMock](https://github.com/jayway/powermock)
+
 ## Use Selenium?
 
 * Try [Fluentlenium](http://fluentlenium.org/)
