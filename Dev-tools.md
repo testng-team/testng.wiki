@@ -1,7 +1,7 @@
 # CI
 
 * [TravisCI](https://travis-ci.org/cbeust/testng)
-* [TeamCity](https://teamcity.jetbrains.com/project.html?projectId=Sandbox_TestNG)
+* [TeamCity](https://teamcity.jetbrains.com/project.html?projectId=TestNG)
 * [AppVeyor](https://ci.appveyor.com/project/juherr/testng/)
 * [JDK9/Jenkins](https://adopt-openjdk.ci.cloudbees.com/job/TestNG/)
 * [JDK9 Jigsaw/Jenkins](https://adopt-openjdk.ci.cloudbees.com/job/TestNG-Jigsaw/)
