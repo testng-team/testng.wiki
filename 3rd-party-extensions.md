@@ -23,6 +23,7 @@
 ## Injection
 * Spring: [spring-test](http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/#testcontext-support-classes-testng)
 * Dagger: [dagger-testng](https://github.com/jinahya/dagger-testng)
+* HK2: [hk2-testng](https://java.net/projects/hk2/sources/git/show/hk2-testing/hk2-testng)
 
 ## Reporters 
 
