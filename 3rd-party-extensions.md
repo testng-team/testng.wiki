@@ -16,10 +16,13 @@
 
 ## Frameworks
 
-* Spring: [spring-test](http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/#testcontext-support-classes-testng)
 * Arquillian: [arquillian-testng-container](http://arquillian.org/modules/core-platform/)
 
 # Extensions
+
+## Injection
+* Spring: [spring-test](http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/#testcontext-support-classes-testng)
+* Dagger: [dagger-testng](https://github.com/jinahya/dagger-testng)
 
 ## Reporters 
 
