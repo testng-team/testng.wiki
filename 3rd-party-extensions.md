@@ -44,6 +44,7 @@
 ## Assertions libraries
 
 * [AssertJ](https://joel-costigliola.github.io/assertj)
+* [LambdaTest](https://github.com/lefou/LambdaTest)
 
 ## Need mocks?
 
