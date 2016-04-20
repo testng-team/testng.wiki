@@ -46,6 +46,11 @@
 * [AssertJ](https://joel-costigliola.github.io/assertj)
 * [LambdaTest](https://github.com/lefou/LambdaTest)
 
+## BDD
+* [JBehave](http://jbehave.org/)
+* [Cucumber JVM](https://cucumber.io/)
+* [JGiven](http://jgiven.org/)
+
 ## Need mocks?
 
 * [Mockito](http://mockito.org)
