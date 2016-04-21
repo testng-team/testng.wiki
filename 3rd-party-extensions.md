@@ -48,9 +48,14 @@
 * [LambdaTest](https://github.com/lefou/LambdaTest)
 
 ## BDD
+
 * [JBehave](http://jbehave.org/)
 * [Cucumber JVM](https://cucumber.io/)
 * [JGiven](http://jgiven.org/)
+
+## Integration test
+
+* [Citrus Framework](http://citrusframework.org/)
 
 ## Need mocks?
 
