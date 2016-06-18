@@ -32,6 +32,7 @@
 * pdf: [pdfngreport](https://github.com/uttesh/pdfngreport)
 * html: [reportng](https://github.com/dwdyer/reportng)
 * html/selenium: [extentreports](https://github.com/anshooarora/extentreports)
+* xslt: [reporty-ng](https://github.com/prash-akella/reporty-ng)
 * [TestNG Parser](https://github.com/tupilabs/testng-parser)
 
 ## Data provider extension
