@@ -14,6 +14,10 @@
 * IntelliJ IDEA: [Testing Frameworks](http://www.jetbrains.com/idea/help/testing-frameworks.html)
 * Netbeans: [Testing](http://wiki.netbeans.org/TestNG)
 
+## Continuous Integration servers
+
+* Jenkins: [testng-plugin](https://wiki.jenkins-ci.org/display/JENKINS/testng-plugin)
+
 ## Frameworks
 
 * Arquillian: [arquillian-testng-container](http://arquillian.org/modules/core-platform/)
