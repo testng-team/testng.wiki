@@ -50,6 +50,7 @@
 ## Assertions libraries
 
 * [AssertJ](https://joel-costigliola.github.io/assertj)
+* [java-power-assert](https://github.com/jkschneider/java-power-assert)
 * [LambdaTest](https://github.com/lefou/LambdaTest)
 
 ## BDD
