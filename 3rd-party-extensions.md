@@ -43,9 +43,10 @@
 
 * csv/json: [test-data-provider](https://github.com/superproxy/test-data-provider)
 
-## Testing on Android?
+## Testing on Mobile?
 
 * [android-testng](https://github.com/LemonadeLabInc/android-testng)
+* [Appium](http://appium.io/)
 
 ## Assertions libraries
 
