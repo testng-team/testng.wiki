@@ -38,6 +38,7 @@
 * html/selenium: [extentreports](https://github.com/anshooarora/extentreports)
 * xslt: [reporty-ng](https://github.com/prash-akella/reporty-ng)
 * [TestNG Parser](https://github.com/tupilabs/testng-parser)
+* [ATU Reporter](http://automationtestingutilities.blogspot.fr/p/reporting.html)
 
 ## Data provider extension
 
