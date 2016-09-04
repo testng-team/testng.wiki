@@ -11,7 +11,7 @@
 ## IDE
 
 * Eclipse: [testng-eclipse](https://github.com/cbeust/testng-eclipse)
-* IntelliJ IDEA: [Testing Frameworks](http://www.jetbrains.com/idea/help/testing-frameworks.html)
+* IntelliJ IDEA: [Testing Frameworks](http://www.jetbrains.com/idea/help/testing-frameworks.html) - [Sources](https://github.com/JetBrains/intellij-community/tree/master/plugins/testng)
 * Netbeans: [Testing](http://wiki.netbeans.org/TestNG)
 
 ## Continuous Integration servers
