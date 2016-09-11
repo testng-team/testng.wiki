@@ -13,3 +13,6 @@ Can anyone provide links to a road map for TestNG, and some release notes or fea
 * [ZenHub](https://zenhub.io) (need a Chrome plugin)
 * [HuBoard](https://huboard.com/cbeust/testng)
 * [Issue state](http://issuestats.com/github/cbeust/testng)
+
+# Test Plans
+[Parallelization Test Plan]
