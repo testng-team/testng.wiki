@@ -15,4 +15,4 @@ Can anyone provide links to a road map for TestNG, and some release notes or fea
 * [Issue state](http://issuestats.com/github/cbeust/testng)
 
 # Test Plans
-[Parallelization Test Plan]
+[Parallelization Test Plan](https://github.com/cbeust/testng/wiki/Test-Plans)
