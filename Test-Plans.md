@@ -13,7 +13,7 @@ This is a high level description of the parallelization use cases that need to b
 **PTP-UC-5** | Parallel by _**classes**_ without dependencies. 
 **PTP-UC-6** | Parallel by _**classes**_ with dependencies. 
 **PTP-UC-7** | Parallel by _**instances**_ without dependencies. 
-# **PTP-UC-8** | Parallel by _**instances**_ with dependencies.
+**PTP-UC-8** | Parallel by _**instances**_ with dependencies.
 
 ## Parallelization Test Matrix
 
