@@ -2,7 +2,7 @@
 
 ## Parallelization Use Cases
 
-This is a high level description of the parallelization use cases that need to be covered by automated tests. The test plan needs to cover all four modes of parallel execution with and without dependencies. Use cases are coarse-grained artifacts. There are numerous scenarios that need to be covered for each of the items listed below: Data providers, factories, sequential suite execution, parallel suite execution and various flavors of dependency conditions. The test matrix that follows this section is a fined-grained breakdown of all the test cases that cover each use case.
+This is a high level description of the parallelization use cases that need to be covered by automated tests. The test plan needs to cover all four modes of parallel execution with and without dependencies. Use cases are coarse-grained artifacts. There are numerous scenarios that need to be covered for each of the items listed below: Data providers, factories, sequential suite execution, parallel suite execution and various flavors of dependency conditions.
 
 **Use Case ID** | **Description** 
 ---| ------------
@@ -17,7 +17,7 @@ This is a high level description of the parallelization use cases that need to b
 
 ## Parallelization Test Matrix
 
-This test matrix breaks down each of the parallelization use cases into a collection of fine-grained test cases. The test matrix is a comprehensive statement _what_ must be tested. It does not address _how_ to implement the test cases, nor does it cover what the inputs are or what the expected outcomes are.
+This test matrix breaks down each of the parallelization use cases into fine-grained test cases. The test matrix is a comprehensive statement _what_ must be tested. It does not address _how_ to implement the test cases, nor does it cover what the inputs are or what the expected outcomes are.
 
 ### **PTP-UC-1**: Parallel by _**methods**_ without dependencies.
 
