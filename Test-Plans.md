@@ -100,3 +100,35 @@ This test matrix breaks down each of the parallelization use cases into fine-gra
 **PTP-TC-62**| Parallel  | Yes | Yes | Inter-suite group | 
 **PTP-TC-63**| Parallel  | Yes | Yes | Inter-suite meta group | 
 **PTP-TC-64**| Parallel  | Yes | Yes | Method, group (intra-class, inter-class, intra-suite, and inter-suite), meta group (Intra-class, inter-class, intra-suite, and inter-suite) | 
+
+## Testing methodology
+
+There are some general areas of concern for a parallelization test. They must cover the following bases:
+
+* That parallel threads are spawned according to the parallelization mode specified.
+* That parallel threads are spawned in accordance with the thread pool limitations specified -- suite thread pool size, data provider thread pool size, and thread counts.
+* That true parallelization is actually taking place. It is possible for multiple threads to be spawned when parallelization is enabled, but they do not actually run in parallel, but rather one after another in sequential fashion
+* When there are dependencies involved, that topological sorting is preserved so that methods execute only after groups and methods they depend on have executed and passed. 
+
+In order to successfully verify all the above, significant bookkeeping is required to accurately track the state of the model execution run:
+
+* The start and end times of each suite 
+* The start and end times of each defined 'test' within the suites
+* The start and end time of each test method
+* The thread pool ID and thread IDs for test method 
+* The order of execution of the test methods 
+* When there are multiple instances of test classes, the methods in the class also need to be mapped to the instance to which they belong
+* When a new thread is spawned, the thread count is recorded.
+* When a thread completes execution, the thread count is recorded.
+
+A synchronized data structure is required to hold all this information. It is like that the use of listeners will be needed to track state information at the test suite and test level. Test methods in the model execution can write state information about themselves to the data structure.
+
+## Parallelization Test Cases
+
+### **PTP-TC-1**: Parallel by methods mode with sequential test suites, no dependencies and no factories or data providers.
+
+VERIFIES:
+
+1. That all methods in one suite are executed before any methods in subsequent suites are executed.
+2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
+3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
