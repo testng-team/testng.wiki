@@ -10,8 +10,6 @@ Can anyone provide links to a road map for TestNG, and some release notes or fea
 * [Bountysource](https://www.bountysource.com/teams/testng)
 
 # Manage issues
-* [ZenHub](https://zenhub.io) (need a Chrome plugin)
-* [HuBoard](https://huboard.com/cbeust/testng)
 * [Issue state](http://issuestats.com/github/cbeust/testng)
 
 # Test Plans
