@@ -20,6 +20,7 @@
 
 ## Frameworks
 
+* QAF: [QMetry Automation Framework](https://qmetry.github.io/qaf/)
 * Arquillian: [arquillian-testng-container](http://arquillian.org/modules/core-platform/)
 
 # Extensions
@@ -32,6 +33,7 @@
 
 ## Reporters 
 
+* json: [QAF Reporter] (https://qmetry.github.io/qaf/latest/dashboard.htm)
 * dashboard: [Allure framework](http://allure.qatools.ru/)
 * pdf: [pdfngreport](https://github.com/uttesh/pdfngreport)
 * html: [reportng](https://github.com/dwdyer/reportng)
