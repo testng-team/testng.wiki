@@ -121,9 +121,9 @@ In order to successfully verify all the above, significant bookkeeping is requir
 * When a new thread is spawned, the thread count is recorded. (TBD)
 * When a thread completes execution, the thread count is recorded. (TBD)
 
-There is an execution state tracker which provides an interface to a synchronized data structure that holds all this information: `test.thread.parallelization.TestNgRunStateTracker`.
+There is an execution state tracker which provides an interface to a synchronized data structure that holds all this information: **`test.thread.parallelization.TestNgRunStateTracker`**.
 
-There is a listener class implementation for the suite, test and test method listeners interfaces that writes state information using the execution state tracker: `test.thread.parallelization.TestNgRunStateListener`.
+There is a listener class implementation for the suite, test and test method listeners interfaces that writes state information using the execution state tracker: **`test.thread.parallelization.TestNgRunStateListener`**.
 
 ## Parallelization Test Cases
 
@@ -143,18 +143,18 @@ SCENARIOS:
 
 1. Single suite with a single test consisting of a single test class with five methods
 
-* The thread count is equal to the number of test methods, ensuring that no method should have to wait for any other method to complete execution 
-* There are NO configuration methods
-* All test methods pass
-* NO ordering is specified
-* `group-by-instances` is NOT set
-* There are no method exclusions
+    * The thread count is equal to the number of test methods, ensuring that no method should have to wait for any other method to complete execution 
+    * There are NO configuration methods
+    * All test methods pass
+    * NO ordering is specified
+    * **`group-by-instances`** is NOT set
+    * There are no method exclusions
 
 2. Three suites with 1, 2 and 3 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class. 
 
-* The thread count is less than the number of test methods, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
-* There are NO configuration methods
-* All test methods pass
-* NO ordering is specified
-* `group-by-instances` is NOT set
-* There are no method exclusions
+    * The thread count is less than the number of test methods, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
+    * There are NO configuration methods
+    * All test methods pass
+    * NO ordering is specified
+    * **`group-by-instances`** is NOT set
+    * There are no method exclusions
