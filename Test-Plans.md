@@ -107,21 +107,23 @@ There are some general areas of concern for a parallelization test. They must co
 
 * That parallel threads are spawned according to the parallelization mode specified.
 * That parallel threads are spawned in accordance with the thread pool limitations specified -- suite thread pool size, data provider thread pool size, and thread counts.
-* That true parallelization is actually taking place. It is possible for multiple threads to be spawned when parallelization is enabled, but they do not actually run in parallel, but rather one after another in sequential fashion
+* That true parallelization is actually taking place. It is possible for multiple threads to be spawned when parallelization is enabled, but they do not actually run in parallel, but rather one after another in sequential fashion. 
 * When there are dependencies involved, that topological sorting is preserved so that methods execute only after groups and methods they depend on have executed and passed. 
 
 In order to successfully verify all the above, significant bookkeeping is required to accurately track the state of the model execution run:
 
-* The start and end times of each suite 
-* The start and end times of each defined 'test' within the suites
-* The start and end time of each test method
-* The thread pool ID and thread IDs for test method 
-* The order of execution of the test methods 
-* When there are multiple instances of test classes, the methods in the class also need to be mapped to the instance to which they belong
-* When a new thread is spawned, the thread count is recorded.
-* When a thread completes execution, the thread count is recorded.
+* The start and end times of each suite (DONE)
+* The start and end times of each defined 'test' within the suites (DONE)
+* The start and end time of each test method (DONE)
+* The thread pool ID and thread IDs for test method (PARTIAL -- Thread ID is now logged)
+* The order of execution of the test methods (DONE)
+* When there are multiple instances of test classes, the methods in the class also need to be mapped to the instance to which they belong (DONE. NEEDS TESTING.)
+* When a new thread is spawned, the thread count is recorded. (TBD)
+* When a thread completes execution, the thread count is recorded. (TBD)
 
-A synchronized data structure is required to hold all this information. It is like that the use of listeners will be needed to track state information at the test suite and test level. Test methods in the model execution can write state information about themselves to the data structure.
+There is an execution state tracker which provides an interface to a synchronized data structure that holds all this information: `test.thread.parallelization.TestNgRunStateTracker`.
+
+There is a listener class implementation for the suite, test and test method listeners interfaces that writes state information using the execution state tracker: `test.thread.parallelization.TestNgRunStateListener`.
 
 ## Parallelization Test Cases
 
@@ -129,6 +131,30 @@ A synchronized data structure is required to hold all this information. It is li
 
 VERIFIES:
 
-1. That all methods in one suite are executed before any methods in subsequent suites are executed.
+1. That all methods in one suite are executed before any methods in subsequent suites are executed
 2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
 3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
+4. That suite-level and test-level events run in the same thread
+5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
+6. That test methods and their associated listener events are executed in separate threads
+7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
+
+SCENARIOS:
+
+1. Single suite with a single test consisting of a single test class with five methods
+
+* The thread count is equal to the number of test methods, ensuring that no method should have to wait for any other method to complete execution 
+* There are NO configuration methods
+* All test methods pass
+* NO ordering is specified
+* `group-by-instances` is NOT set
+* There are no method exclusions
+
+2. Three suites with 1, 2 and 3 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class. 
+
+* The thread count is less than the number of test methods, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
+* There are NO configuration methods
+* All test methods pass
+* NO ordering is specified
+* `group-by-instances` is NOT set
+* There are no method exclusions
