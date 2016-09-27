@@ -1,5 +1,3 @@
-# **PTP-TC-1**: Parallel by methods mode with sequential test suites, no dependencies and no factories or data providers.
-
 ## **VERIFIES**:
 
 1. That all methods in one suite are executed before any methods in subsequent suites are executed
