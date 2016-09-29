@@ -136,7 +136,7 @@ There is a listener class implementation for the suite, test and test method lis
 3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
 4. That suite-level and test-level events run in the same thread
 5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-6. That test methods and their associated listener events are executed in separate threads
+6. That different test methods and their associated listener events are executed in separate threads
 7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
 
 **SCENARIOS**:
@@ -158,6 +158,36 @@ There is a listener class implementation for the suite, test and test method lis
     * For one of the suites, the parallel mode is specified at the suite level, and the thread counts are specified at the test level (thread counts for each test differ)
     * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
     * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution
+    * There are NO configuration methods
+    * All test methods pass
+    * NO ordering is specified
+    * **`group-by-instances`** is NOT set
+    * There are no method exclusions
+
+### **PTP-TC-2**: Parallel by methods mode with parallel test suites, no dependencies and no factories or data providers.
+
+**VERIFIES**:
+
+1. That the suites are run in parallel, but that their tests are run sequentially
+2. That the test methods in the tests for each suite are executed in parallel fashion according to their individual thread count limitations
+3. That when the number of suites executing in parallel reaches the specified suite thread pool size, that no additional suite-level threads are spawned until the number of suites executing in parallel drops below the specified suite thread pool size
+4. When the number of methods executing in parallel for a given suite reaches the specified thread count, that no additional method-level threads are spawned until the number of methods executing for that suite drops below its specified thread count
+5. That when the number of suites executing in parallel drops below the suite thread pool size and there are still suites in the queue, a new suite begins execution.
+6. That when thread count drops below the maximum for a given suite and there are still methods in the queue for that suite, a new method begins execution
+7. That suite-level and test-level events run in the same thread for each suite executing in parallel
+8. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
+9. That different test methods and their associated listener events are executing in different threads 
+10. That separate threads in which suites execution are run in true parallel fashion and not in sequential order
+11. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
+
+**SCENARIOS**:
+
+2. Two suites with 1 and 2 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class.
+
+    * The suite thread pool is 3, so neither suite should have to wait for the other to complete execution
+    * For both suites, the thread count and parallel mode are specified at the suite level
+    * The thread count is less than the number of test methods in a test for one of the suites, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
+    * The thread count is more than the number of test methods for the rest of the test, ensuring that none of their test methods should have to wait for any other method to complete execution
     * There are NO configuration methods
     * All test methods pass
     * NO ordering is specified
