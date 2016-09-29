@@ -187,7 +187,7 @@ There is a listener class implementation for the suite, test and test method lis
     * The suite thread pool is 3, so neither suite should have to wait for the other to complete execution
     * For both suites, the thread count and parallel mode are specified at the suite level
     * The thread count is less than the number of test methods in a test for one of the suites, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
-    * The thread count is more than the number of test methods for the rest of the test, ensuring that none of their test methods should have to wait for any other method to complete execution
+    * The thread count is more than the number of test methods for the rest of the tests, ensuring that none of their test methods should have to wait for any other method to complete execution
     * There are NO configuration methods
     * All test methods pass
     * NO ordering is specified
