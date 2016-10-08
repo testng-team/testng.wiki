@@ -219,14 +219,14 @@ There is a listener class implementation for the suite, test and test method lis
 5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
 6. That different test methods and their associated listener events are executed in separate threads
 7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
-8. That the methods are run for each data set given to them by the data provider in accordance with the thread count specified in parallel by methods mode.
+8. That the methods are run for each data set given to them by the data provider in accordance with the thread count specified in parallel by methods mode. The data provider is NOT parallel, so each invocation of the method should in in the same thread.
 
 **SCENARIOS**:
 
 1. Single suite with a single test consisting of a single test class with five methods with a data provider specifying 3 sets of data
  
     * Thread count and parallel mode are specified at the suite level
-    * The thread count is equal to the number of test methods times 3, the number of times each method will be invoked with a data set from the data provider, ensuring that no method should have to wait for any other method to complete execution 
+    * The thread count is equal to the number of test methods times 3, the number of times each method will be invoked with a data set from the data provider. Expectation is that only 5 threads will be spawned, one for each of the methods and that in this thread, the method will be invoked 3 times, once for each set of data from the data provider. 
     * There are NO configuration methods
     * All test methods pass
     * NO ordering is specified
