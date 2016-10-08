@@ -221,6 +221,8 @@ There is a listener class implementation for the suite, test and test method lis
 7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
 8. That the methods are run for each data set given to them by the data provider in accordance with the thread count specified in parallel by methods mode.
 
+**SCENARIOS**:
+
 1. Single suite with a single test consisting of a single test class with five methods with a data provider specifying 3 sets of data
  
     * Thread count and parallel mode are specified at the suite level
