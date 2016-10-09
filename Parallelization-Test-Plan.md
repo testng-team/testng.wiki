@@ -260,7 +260,7 @@ There is a listener class implementation for the suite, test and test method lis
 
 **SCENARIOS**:
 
-1. Three suites with 1, 2 and 3 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class.
+1. Three suites with 1, 2 and 3 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class.  Some test classes have a mixture of some methods that use a data provider and some which do not. The data providers provide data sets of varying sizes.
 
     * The suite thread pool is 2, so one suite will have to wait for one of the others to complete execution before it can begin execution
     * For one of the suites, the thread count and parallel mode are specified at the suite level
