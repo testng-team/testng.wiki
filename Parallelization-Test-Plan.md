@@ -21,7 +21,7 @@ This test matrix breaks down each of the parallelization use cases into fine-gra
 
 ### **PTP-UC-1**: Parallel by _**methods**_ without dependencies.
 
-**Test Case ID** | **Suite execution mode** | **Data Provider** | **Factory** | **Dependencies** |
+**Test Case ID** | **Suite execution mode** | **Data Provider (Non-Parallel)** | **Factory** | **Dependencies** |
 -----------------| -------------------------| ------------------| ------------| -----------------|
 **PTP-TC-1**| Sequential | No | No | N/A |      
 **PTP-TC-2**| Parallel | No | No | N/A |            
@@ -34,7 +34,7 @@ This test matrix breaks down each of the parallelization use cases into fine-gra
 
 ### **PTP-UC-2**: Parallel by _**methods**_ with dependencies
 
-**Test Case ID** | **Suite execution mode** | **Data Provider** | **Factory** | **Dependencies**|
+**Test Case ID** | **Suite execution mode** | **Data Provider (Non-Parallel)** | **Factory** | **Dependencies**|
 -----------------| -------------------------| ------------------| ------------| ----------------|
 **PTP-TC-9**| Sequential | No | No | Method |   
 **PTP-TC-10**| Sequential | No | No | Intra-class group | 
