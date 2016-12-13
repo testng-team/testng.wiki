@@ -20,8 +20,9 @@
 
 ## Frameworks
 
-* QAF: [QMetry Automation Framework](https://qmetry.github.io/qaf/)
+* SBT: [sbt-testng](https://github.com/sbt/sbt-testng)
 * Arquillian: [arquillian-testng-container](http://arquillian.org/modules/core-platform/)
+* QAF: [QMetry Automation Framework](https://qmetry.github.io/qaf/)
 
 # Extensions
 
@@ -49,7 +50,6 @@
 
 ## Testing on Mobile?
 
-* QAF: [QMetry Automation Framework](https://qmetry.github.io/qaf/)
 * [android-testng](https://github.com/LemonadeLabInc/android-testng)
 * [Appium](http://appium.io/)
 
@@ -62,7 +62,6 @@
 
 ## BDD
 
-* QAF-BDD: [QMetry Automation Framework](https://qmetry.github.io/qaf/)
 * [JBehave](http://jbehave.org/)
 * [Cucumber JVM](https://cucumber.io/) - https://github.com/igniteram/testng-cucumber
 * [JGiven](http://jgiven.org/)
@@ -78,7 +77,6 @@
 
 ## Use Selenium?
 
-* QAF: [QMetry Automation Framework](https://qmetry.github.io/qaf/)
 * [Fluentlenium](http://fluentlenium.org/)
 * [SeLion](http://paypal.github.io/SeLion/index.html)
 
