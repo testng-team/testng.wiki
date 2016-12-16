@@ -285,7 +285,7 @@ There is a listener class implementation for the suite, test and test method lis
 5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
 6. That different test methods and their associated listener events are executed in separate threads
 7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
-8. That the methods are run for each test class instance created by a factory in accordance with the thread count specified in parallel by methods mode, and that the methods for one instance are run before any methods in another instance are run.
+8. That the methods are run for each test class instance created by a factory in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
 
 **SCENARIOS**:
 
