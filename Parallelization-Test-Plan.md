@@ -273,3 +273,38 @@ There is a listener class implementation for the suite, test and test method lis
     * NO ordering is specified
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
+
+### **PTP-TC-5**: Parallel by methods mode with sequential test suites using a factory but no dependencies and no factories.
+
+**VERIFIES**:
+
+1. That all methods in the test class instances for one suite are executed before any methods in instances of test classes in subsequent suites are executed
+2. That instances of a given test class are run sequentially.
+2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
+3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
+4. That suite-level and test-level events run in the same thread
+5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
+6. That different test methods and their associated listener events are executed in separate threads
+7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
+
+**SCENARIOS**:
+
+1. Single suite with a single test consisting of a single test class with five methods with a data provider specifying 3 sets of data
+ 
+    * Thread count and parallel mode are specified at the suite level
+    * The thread count is equal to the number of test methods times 3, the number of times each method will be invoked with a data set from the data provider. Expectation is that only 5 threads will be spawned, one for each of the methods and that in this thread, the method will be invoked 3 times, once for each set of data from the data provider. 
+    * There are NO configuration methods
+    * All test methods pass
+    * NO ordering is specified
+    * **`group-by-instances`** is NOT set
+    * There are no method exclusions
+
+2. Two suites with 1 and 2 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class. Each test class has some methods with use a data provider and some which do not. Two data providers are used: one which provides two sets of data, one which provide three sets of data.
+
+    * For both suites, the thread count and parallel mode are specified at the suite level
+    * The thread count is less than the number of test methods for all tests in both suites, so methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that a thread for a method does not terminate until the method has been invoked for all sets of data if it uses a data provider.
+    * There are NO configuration methods
+    * All test methods pass
+    * NO ordering is specified
+    * group-by-instances is NOT set
+    * There are no method exclusions
