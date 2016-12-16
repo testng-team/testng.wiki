@@ -278,18 +278,18 @@ There is a listener class implementation for the suite, test and test method lis
 
 **VERIFIES**:
 
-1. That all methods in the test class instances for one suite are executed before any methods in instances of test classes in subsequent suites are executed
-2. That instances of a given test class are run sequentially.
+1. That all methods in one suite are executed before any methods in subsequent suites are executed
 2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
 3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
 4. That suite-level and test-level events run in the same thread
 5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
 6. That different test methods and their associated listener events are executed in separate threads
 7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
+8. That the methods are run for each test class instance created by a factory in accordance with the thread count specified in parallel by methods mode, and that the methods for one instance are run before any methods in another instance are run.
 
 **SCENARIOS**:
 
-1. Single suite with a single test consisting of a single test class with five methods with a data provider specifying 3 sets of data
+1. Single suite with a single test consisting of a factory that provides two instances of a single test class with five methods
  
     * Thread count and parallel mode are specified at the suite level
     * The thread count is equal to the number of test methods times 3, the number of times each method will be invoked with a data set from the data provider. Expectation is that only 5 threads will be spawned, one for each of the methods and that in this thread, the method will be invoked 3 times, once for each set of data from the data provider. 
