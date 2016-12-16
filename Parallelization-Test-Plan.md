@@ -292,7 +292,7 @@ There is a listener class implementation for the suite, test and test method lis
 1. Single suite with a single test consisting of a factory that provides two instances of a single test class with five methods
  
     * Thread count and parallel mode are specified at the suite level
-    * The thread count is equal to the number of test methods times 3, the number of times each method will be invoked with a data set from the data provider. Expectation is that only 5 threads will be spawned, one for each of the methods and that in this thread, the method will be invoked 3 times, once for each set of data from the data provider. 
+    * The thread count is equal to the number of test methods times 2, the number of times each method will be invoked because there are two instances of the test class. Expectation is that 10 threads will be spawned because each method will run once for each of the two instances and that each instance of a test method  will run in separate threads. 
     * There are NO configuration methods
     * All test methods pass
     * NO ordering is specified
