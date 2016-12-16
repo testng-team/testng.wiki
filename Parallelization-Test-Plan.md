@@ -274,7 +274,7 @@ There is a listener class implementation for the suite, test and test method lis
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
 
-### **PTP-TC-5**: Parallel by methods mode with sequential test suites using a factory but no dependencies and no factories.
+### **PTP-TC-5**: Parallel by methods mode with sequential test suites using a factory but no dependencies and no data providers.
 
 **VERIFIES**:
 
