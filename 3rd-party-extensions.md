@@ -42,6 +42,7 @@
 * xslt: [reporty-ng](https://github.com/prash-akella/reporty-ng)
 * [TestNG Parser](https://github.com/tupilabs/testng-parser)
 * [ATU Reporter](http://automationtestingutilities.blogspot.fr/p/reporting.html)
+* [Video recorder for UI tests](https://github.com/SergeyPirogov/video-recorder-java)
 
 ## Data provider extension
 
