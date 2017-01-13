@@ -299,10 +299,10 @@ There is a listener class implementation for the suite, test and test method lis
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
 
-2. Two suites with 1 and 2 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class. Each test class has some methods with use a data provider and some which do not. Two data providers are used: one which provides two sets of data, one which provide three sets of data.
+2. Two suites with 1 and 2 tests respectively. One test for a suite shall consist of a single test class without a factory while the rest shall consist of factories which provide multiple instances of multiple test classes.
 
     * For both suites, the thread count and parallel mode are specified at the suite level
-    * The thread count is less than the number of test methods for all tests in both suites, so methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that a thread for a method does not terminate until the method has been invoked for all sets of data if it uses a data provider.
+    * The thread count is less than the number of test methods for all tests in both suites, so methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that threads will be spawned for each test method that executes just as they would if there were no factory and test suites simply used the default mechanism for instantiating single instances of the test classes.
     * There are NO configuration methods
     * All test methods pass
     * NO ordering is specified
