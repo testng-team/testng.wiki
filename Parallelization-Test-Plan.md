@@ -156,7 +156,7 @@ There is a listener class implementation for the suite, test and test method lis
     * For one of the suites, the thread count and parallel mode are specified at the suite level
     * For one of the suites, the thread count and parallel mode are specified at the test level
     * For one of the suites, the parallel mode is specified at the suite level, and the thread counts are specified at the test level (thread counts for each test differ)
-    * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
+    * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution.
     * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution
     * There are NO configuration methods
     * All test methods pass
@@ -186,7 +186,7 @@ There is a listener class implementation for the suite, test and test method lis
 
     * The suite thread pool is 2, so neither suite should have to wait for the other to complete execution
     * For both suites, the thread count and parallel mode are specified at the suite level
-    * The thread count is less than the number of test methods in a test for one of the suites, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
+    * The thread count is less than the number of test methods in a test for one of the suites, so some methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution.
     * The thread count is more than the number of test methods for the rest of the tests, ensuring that none of their test methods should have to wait for any other method to complete execution
     * There are NO configuration methods
     * All test methods pass
@@ -200,7 +200,7 @@ There is a listener class implementation for the suite, test and test method lis
     * For one of the suites, the thread count and parallel mode are specified at the suite level
     * For one of the suites, the thread count and parallel mode are specified at the test level
     * For one of the suites, the parallel mode is specified at the suite level, and the thread counts are specified at the test level (thread counts for each test differ)
-    * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution.
+    * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution.
     * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution
     * There are NO configuration methods
     * All test methods pass
@@ -236,7 +236,7 @@ There is a listener class implementation for the suite, test and test method lis
 2. Two suites with 1 and 2 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class. Each test class has some methods with use a data provider and some which do not. Two data providers are used: one which provides two sets of data, one which provide three sets of data.
 
     * For both suites, the thread count and parallel mode are specified at the suite level
-    * The thread count is less than the number of test methods for all tests in both suites, so methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that a thread for a method does not terminate until the method has been invoked for all sets of data if it uses a data provider.
+    * The thread count is less than the number of test methods for all tests in both suites, so methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that a thread for a method does not terminate until the method has been invoked for all sets of data if it uses a data provider.
     * There are NO configuration methods
     * All test methods pass
     * NO ordering is specified
@@ -266,7 +266,7 @@ There is a listener class implementation for the suite, test and test method lis
     * For one of the suites, the thread count and parallel mode are specified at the suite level
     * For one of the suites, the thread count and parallel mode are specified at the test level
     * For one of the suites, the parallel mode is specified at the suite level, and the thread counts are specified at the test level (thread counts for each test differ)
-    * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that a thread for a method does not terminate until the method has been invoked for all sets of data if it uses a data provider.
+    * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that a thread for a method does not terminate until the method has been invoked for all sets of data if it uses a data provider.
     * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution. The expectation is that a thread for a method does not terminate until the method has been invoked for all sets of data if it uses a data provider.
     * There are NO configuration methods
     * All test methods pass
@@ -302,7 +302,7 @@ There is a listener class implementation for the suite, test and test method lis
 2. Two suites with 1 and 2 tests respectively. One test for a suite shall consist of a single test class without a factory while the rest shall consist of factories which provide multiple instances of multiple test classes.
 
     * For both suites, the thread count and parallel mode are specified at the suite level
-    * The thread count is less than the number of test methods for all tests in both suites, so methods will have to wait the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that threads will be spawned for each test method that executes just as they would if there were no factories and test suites simply used the default mechanism for instantiating single instances of the test classes.
+    * The thread count is less than the number of test methods for all tests in both suites, so methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that threads will be spawned for each test method that executes just as they would if there were no factories and test suites simply used the default mechanism for instantiating single instances of the test classes.
     * There are NO configuration methods
     * All test methods pass
     * NO ordering is specified
