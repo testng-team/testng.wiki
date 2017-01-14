@@ -177,7 +177,7 @@ There is a listener class implementation for the suite, test and test method lis
 7. That suite-level and test-level events run in the same thread for each suite executing in parallel
 8. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
 9. That different test methods and their associated listener events are executing in different threads 
-10. That separate threads in which suites execution are run in true parallel fashion and not in sequential order
+10. That separate threads in which suites execute are run in true parallel fashion and not in sequential order
 11. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
 
 **SCENARIOS**:
@@ -254,7 +254,7 @@ There is a listener class implementation for the suite, test and test method lis
 7. That suite-level and test-level events run in the same thread for each suite executing in parallel
 8. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
 9. That different test methods and their associated listener events are executing in different threads 
-10. That separate threads in which suites execution are run in true parallel fashion and not in sequential order
+10. That separate threads in which suites execute are run in true parallel fashion and not in sequential order
 11. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
 12. That the methods are run for each data set given to them by the data provider in accordance with the thread count specified in parallel by methods mode. The data provider is NOT parallel, so each invocation of the method should in in the same thread.
 
@@ -274,7 +274,7 @@ There is a listener class implementation for the suite, test and test method lis
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
 
-### **PTP-TC-5**: Parallel by methods mode with sequential test suites using a factory but no dependencies and no data providers.
+### **PTP-TC-5**: Parallel by methods mode with sequential test suites using factories but no dependencies and no data providers.
 
 **VERIFIES**:
 
@@ -307,4 +307,37 @@ There is a listener class implementation for the suite, test and test method lis
     * All test methods pass
     * NO ordering is specified
     * group-by-instances is NOT set
+    * There are no method exclusions
+
+### **PTP-TC-6**: Parallel by methods mode with parallel test suites using factories but no dependencies and no data providers.
+**VERIFIES**:
+
+1. That the suites are run in parallel, but that their tests are run sequentially
+2. That the test methods in the tests for each suite are executed in parallel fashion according to their individual thread count limitations
+3. That when the number of suites executing in parallel reaches the specified suite thread pool size, that no additional suite-level threads are spawned until the number of suites executing in parallel drops below the specified suite thread pool size
+4. When the number of methods executing in parallel for a given suite reaches the specified thread count, that no additional method-level threads are spawned until the number of methods executing for that suite drops below its specified thread count
+5. That when the number of suites executing in parallel drops below the suite thread pool size and there are still suites in the queue, a new suite begins execution.
+6. That when thread count drops below the maximum for a given suite and there are still methods in the queue for that suite, a new method begins execution
+7. That suite-level and test-level events run in the same thread for each suite executing in parallel
+8. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
+9. That different test methods and their associated listener events are executing in different threads 
+10. That separate threads in which suites execute are run in true parallel fashion and not in sequential order
+11. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
+12. That the methods are run for each test class instance created by a factory in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
+
+**SCENARIOS**:
+
+1. Three suites with 1, 2 and 3 tests respectively. One test for a suite shall consist of a single test class while the rest shall consist of more than one test class.
+
+    * The suite thread pool is 2, so one suite will have to wait for one of the others to complete execution before it can begin execution
+    * For one of the suites, the thread count and parallel mode are specified at the suite level
+    * For one of the suites, the thread count and parallel mode are specified at the test level
+    * For one of the suites, the parallel mode is specified at the suite level, and the thread counts are specified at the test level (thread counts for each test differ)
+    * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution.
+    * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution
+    * The expectation is that threads will be spawned for each test method that executes just as they would if there were no factories and test suites simply used the default mechanism for instantiating single instances of the test classes.
+    * There are NO configuration methods
+    * All test methods pass
+    * NO ordering is specified
+    * **`group-by-instances`** is NOT set
     * There are no method exclusions
