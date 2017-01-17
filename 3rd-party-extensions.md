@@ -34,7 +34,8 @@
 
 ## Reporters 
 
-* json: [QAF Reporter] (https://qmetry.github.io/qaf/latest/qaf_reporting.html)
+* [logback reporter](https://github.com/sbabcoc/logback-testng)
+* json: [QAF Reporter](https://qmetry.github.io/qaf/latest/qaf_reporting.html)
 * dashboard: [Allure framework](http://allure.qatools.ru/)
 * pdf: [pdfngreport](https://github.com/uttesh/pdfngreport)
 * html: [reportng](https://github.com/dwdyer/reportng)
