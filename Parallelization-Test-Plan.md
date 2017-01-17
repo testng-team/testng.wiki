@@ -342,3 +342,30 @@ There is a listener class implementation for the suite, test and test method lis
     * NO ordering is specified
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
+
+### **PTP-TC-7**: Parallel by methods mode with sequential test suites using a factory with uses a non-parallel data provider and there are no dependencies.
+
+**VERIFIES**:
+
+1. That all methods in one suite are executed before any methods in subsequent suites are executed
+2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
+3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
+4. That suite-level and test-level events run in the same thread
+5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
+6. That different test methods and their associated listener events are executed in separate threads
+7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
+8. That the methods are run for each test class instance created by a factory for each data set given by the data provider in accordance with the thread count specified in parallel by methods mode
+9. That methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
+
+**SCENARIOS**:
+
+1. Single suite with a single test consisting of a single test class with five methods with a factory method using a data provider specifying 3 sets of data
+ 
+    * Thread count and parallel mode are specified at the suite level
+    * The thread count is equal to the number of test methods times 3, the number of times each method will be invoked with a data set from the data provider. Expectation is that only 15 threads will be spawned at once. There will be three instances of the test class, one for each of the three data sets and each instance will have the five test methods defined on the class, for a total of 15 test method invocations. 
+    * No test method invocation should be queued because the thread count is sufficient to service all the test method invocations.
+    * There are NO configuration methods
+    * All test methods pass
+    * NO ordering is specified
+    * **`group-by-instances`** is NOT set
+    * There are no method exclusions
