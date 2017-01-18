@@ -299,7 +299,7 @@ There is a listener class implementation for the suite, test and test method lis
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
 
-2. Two suites with 1 and 2 tests respectively. One suite with two tests which have a test for a suite shall consist of a single test class without a factory while the other shall consist of factories which provide multiple instances of multiple test classes. One suite shall consist of a single test with multiple test classes which uses factories.
+2. Two suites with 1 and 2 tests respectively. One suite with two tests has a test consisting of a single test class without a factory while the other consists of factories which provide multiple instances of multiple test classes. One suite shall consist of a single test with multiple test classes which uses factories.
 
     * For both suites, the thread count and parallel mode are specified at the suite level
     * The thread count is less than the number of test methods for all tests in both suites, so methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution. The expectation is that threads will be spawned for each test method that executes just as they would if there were no factories and test suites simply used the default mechanism for instantiating single instances of the test classes.
@@ -328,7 +328,7 @@ There is a listener class implementation for the suite, test and test method lis
 
 **SCENARIOS**:
 
-1. Three suites with 1, 2 and 3 tests respectively. One suite with two tests which have a test for a suite shall consist of a single test class without a factory while the other shall consist of factories which provide multiple instances of multiple test classes. One suite shall consist of a single test with multiple test classes which uses factories. One suite shall have multiple tests with multiple classes, none of which use a factory.
+1. Three suites with 1, 2 and 3 tests respectively. One suite with two tests has a test consisting of a single test class without a factory while the other shall consist of factories which provide multiple instances of multiple test classes. One suite shall consist of a single test with multiple test classes which uses factories. One suite shall have multiple tests with multiple classes, none of which use a factory.
 
     * The suite thread pool is 2, so one suite will have to wait for one of the others to complete execution before it can begin execution
     * For one of the suites, the thread count and parallel mode are specified at the suite level
@@ -390,7 +390,7 @@ There is a listener class implementation for the suite, test and test method lis
 
 **SCENARIOS**:
 
-1. Three suites with 1, 2 and 3 tests respectively. One suite with two tests which have a test for a suite shall consist of a single test class without a factory while the other shall consist of factories using data providers. One suite shall consist of a single test with multiple test classes which uses factories which use data providers with varying numbers of data sets. One suite shall have multiple tests with multiple classes, none of which use a factory.
+1. Three suites with 1, 2 and 3 tests respectively. One suite with two tests has a test consisting of a single test class without a factory while the other shall consist of test classes with factories using data providers. One suite shall consist of a single test with multiple test classes with factories using data providers with varying numbers of data sets. One suite shall have multiple tests with multiple classes, none of which use a factory.
 
     * The suite thread pool is 2, so one suite will have to wait for one of the others to complete execution before it can begin execution
     * For one of the suites, the thread count and parallel mode are specified at the suite level
@@ -404,4 +404,3 @@ There is a listener class implementation for the suite, test and test method lis
     * NO ordering is specified
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
-
