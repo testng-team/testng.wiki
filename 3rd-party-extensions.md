@@ -32,18 +32,18 @@
 * Dagger: [dagger-testng](https://github.com/jinahya/dagger-testng)
 * HK2: [hk2-testng](https://java.net/projects/hk2/sources/git/show/hk2-testing/hk2-testng)
 
-## Reporters 
+## Reporters / Loggers
 
-* [logback reporter](https://github.com/sbabcoc/logback-testng)
+* logback: [Appender for TestNG Reporter](https://github.com/sbabcoc/logback-testng)
 * json: [QAF Reporter](https://qmetry.github.io/qaf/latest/qaf_reporting.html)
-* dashboard: [Allure framework](http://allure.qatools.ru/)
-* pdf: [pdfngreport](https://github.com/uttesh/pdfngreport)
-* html: [reportng](https://github.com/dwdyer/reportng)
-* html/selenium: [extentreports](https://github.com/anshooarora/extentreports)
-* xslt: [reporty-ng](https://github.com/prash-akella/reporty-ng)
-* [TestNG Parser](https://github.com/tupilabs/testng-parser)
-* [ATU Reporter](http://automationtestingutilities.blogspot.fr/p/reporting.html)
-* [Video recorder for UI tests](https://github.com/SergeyPirogov/video-recorder-java)
+* dashboard: [Allure Framework](http://allure.qatools.ru/)
+* pdf: [PDF report plugin for TestNG](https://github.com/uttesh/pdfngreport)
+* html: [HTML/XML reporting plugin for TestNG](https://github.com/dwdyer/reportng)
+* html/selenium: [Open-Source Reports API for Java](https://github.com/anshooarora/extentreports)
+* xslt: [Pretty Reports for TestNG](https://github.com/prash-akella/reporty-ng)
+* xslt: [TestNG Results Parser](https://github.com/tupilabs/testng-parser)
+* testng/selenium: [Graphical TestNG Reporting](http://automationtestingutilities.blogspot.fr/p/reporting.html)
+* video: [Video Recorder for UI Tests](https://github.com/SergeyPirogov/video-recorder-java)
 
 ## Data provider extension
 
