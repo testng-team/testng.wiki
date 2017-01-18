@@ -390,7 +390,7 @@ There is a listener class implementation for the suite, test and test method lis
 
 **SCENARIOS**:
 
-1. Three suites with 1, 2 and 3 tests respectively. One suite with two tests has a test consisting of a single test class without a factory while the other shall consist of test classes with factories using data providers. One suite shall consist of a single test with multiple test classes with factories using data providers with varying numbers of data sets. One suite shall have multiple tests with multiple classes, none of which use a factory.
+1. Three suites with 1, 2 and 3 tests respectively. One suite with two tests has a test consisting of a single test class without a factory while the other shall consist of test classes with factories using data providers with varying numbers of data sets. One suite shall consist of a single test with multiple test classes with factories using data providers with varying numbers of data sets. One suite shall have multiple tests with multiple classes, none of which use a factory.
 
     * The suite thread pool is 2, so one suite will have to wait for one of the others to complete execution before it can begin execution
     * For one of the suites, the thread count and parallel mode are specified at the suite level
