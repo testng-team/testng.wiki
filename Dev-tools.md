@@ -8,7 +8,7 @@
 
 # Analyse
 
-* [SonarQube](http://www.sonarqube.org/dashboard/index?id=org.testng:testng)
+* [SonarQube](https://sonarqube.com/dashboard/index?id=org.testng%3Atestng)
 * [Versioneye](https://www.versioneye.com/java/org.testng:testng/6.9.9)
 
 # Maven repositories
