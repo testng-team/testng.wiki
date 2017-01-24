@@ -8,6 +8,13 @@
 
 # Analyse
 
-* [SonarQube](http://nemo.sonarqube.org/dashboard/index?id=org.testng:testng)
+* [SonarQube](http://www.sonarqube.org/dashboard/index?id=org.testng:testng)
 * [Versioneye](https://www.versioneye.com/java/org.testng:testng/6.9.9)
+
+# Maven repositories
+
+* SNAPSHOT repository: https://oss.sonatype.org/content/repositories/snapshots/
+  Show [available versions](https://oss.sonatype.org/content/repositories/snapshots/org/testng/testng/)
+
+-> TODO add gradle/maven documentation
 
