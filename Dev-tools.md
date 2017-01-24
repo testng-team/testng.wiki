@@ -14,6 +14,7 @@
 # Maven repositories
 
 * SNAPSHOT repository: https://oss.sonatype.org/content/repositories/snapshots/
+
   Show [available versions](https://oss.sonatype.org/content/repositories/snapshots/org/testng/testng/)
 
 -> TODO add gradle/maven documentation
