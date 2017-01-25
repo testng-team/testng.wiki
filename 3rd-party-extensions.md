@@ -23,6 +23,7 @@
 * SBT: [sbt-testng](https://github.com/sbt/sbt-testng)
 * Arquillian: [arquillian-testng-container](http://arquillian.org/modules/core-platform/)
 * QAF: [QMetry Automation Framework](https://qmetry.github.io/qaf/)
+* JavaEE: [TomEE](https://tomee.apache.org/developer/testing/applicationcomposer/index.html)
 
 # Extensions
 
