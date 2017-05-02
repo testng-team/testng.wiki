@@ -83,6 +83,7 @@
 * [Fluentlenium](http://fluentlenium.org/)
 * [SeLion](http://paypal.github.io/SeLion/index.html)
 * [Selenide](http://selenide.org)
+* [BrowserStack](https://github.com/browserstack/testng-browserstack)
 
 # And maybe more...
 On [OpenHUB](https://www.openhub.net/p?ref=homepage&query=testng).
