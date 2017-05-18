@@ -50,6 +50,7 @@
 
 * XML/CSV/Excel/Json/DB: [QMetry Automation Framework](https://qmetry.github.io/qaf/latest/maketest_data_driven.html)
 * csv/json: [test-data-provider](https://github.com/superproxy/test-data-provider)
+* Benerator: [Feed4TestNG](http://databene.org/feed4testng)
 
 ## Testing on Mobile?
 
