@@ -137,27 +137,29 @@ In the simple parallelization test case, the following conditions apply:
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
 
-All tests with parallelization by methods verify the following:
+**TEST CASES FOR SEQUENTIAL SUITES VERIFY**:
 
-1. If test suites are sequential, all methods in one suite are executed before any methods in subsequent suites are executed
-2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
-3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
-4. If test suites are sequential, that suite-level and test-level events run in the same thread
-5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-6. That different test methods and their associated listener events are executed in separate threads
-7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
+1. All methods in one suite are executed before any methods in subsequent suites are executed
+2. That suite-level and test-level events run in the same thread
+
+**TEST CASES FOR PARALLEL SUITES VERIFY**:
+
+1. That the suites are run in parallel, but that their tests are run sequentially
+2. That the test methods in the tests for each suite are executed in parallel fashion according to their individual thread count limitations
+3. That when the number of suites executing in parallel reaches the specified suite thread pool size, that no additional suite-level threads are spawned until the number of suites executing in parallel drops below the specified suite thread pool size
+4. That when the number of suites executing in parallel drops below the suite thread pool size and there are still suites in the queue, a new suite begins execution.
+5. That suite-level and test-level events run in the same thread for each suite executing in parallel
+6. That separate threads in which suites execute are run in true parallel fashion and not in sequential order
+
+**ALL TEST CASES VERIFY**:
+
+1. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
+2. That different test methods and their associated listener events are executing in different threads 
+3. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
+4. When the number of methods executing in parallel for a given suite reaches the specified thread count, that no additional method-level threads are spawned until the number of methods executing for that suite drops below its specified thread count
+5. That when thread count drops below the maximum for a given suite and there are still methods in the queue for that suite, a new method begins execution
 
 #### **PTP-TC-1**: Parallel by methods mode with sequential test suites, no dependencies and no factories or data providers.
-
-**VERIFIES**:
-
-1. That all methods in one suite are executed before any methods in subsequent suites are executed
-2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
-3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
-4. That suite-level and test-level events run in the same thread
-5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-6. That different test methods and their associated listener events are executed in separate threads
-7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
 
 **SCENARIOS**:
 
@@ -175,20 +177,6 @@ All tests with parallelization by methods verify the following:
     * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution
 
 #### **PTP-TC-2**: Parallel by methods mode with parallel test suites, no dependencies and no factories or data providers.
-
-**VERIFIES**:
-
-1. That the suites are run in parallel, but that their tests are run sequentially
-2. That the test methods in the tests for each suite are executed in parallel fashion according to their individual thread count limitations
-3. That when the number of suites executing in parallel reaches the specified suite thread pool size, that no additional suite-level threads are spawned until the number of suites executing in parallel drops below the specified suite thread pool size
-4. When the number of methods executing in parallel for a given suite reaches the specified thread count, that no additional method-level threads are spawned until the number of methods executing for that suite drops below its specified thread count
-5. That when the number of suites executing in parallel drops below the suite thread pool size and there are still suites in the queue, a new suite begins execution.
-6. That when thread count drops below the maximum for a given suite and there are still methods in the queue for that suite, a new method begins execution
-7. That suite-level and test-level events run in the same thread for each suite executing in parallel
-8. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-9. That different test methods and their associated listener events are executing in different threads 
-10. That separate threads in which suites execute are run in true parallel fashion and not in sequential order
-11. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
 
 **SCENARIOS**:
 
@@ -212,14 +200,7 @@ All tests with parallelization by methods verify the following:
 
 **VERIFIES**:
 
-1. That all methods in one suite are executed before any methods in subsequent suites are executed
-2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
-3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
-4. That suite-level and test-level events run in the same thread
-5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-6. That different test methods and their associated listener events are executed in separate threads
-7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
-8. That the methods are run for each data set given to them by the data provider in accordance with the thread count specified in parallel by methods mode. The data provider is NOT parallel, so each invocation of the method should in in the same thread.
+That the methods are run for each data set given to them by the data provider in accordance with the thread count specified in parallel by methods mode. The data provider is NOT parallel, so each invocation of the method should in in the same thread.
 
 **SCENARIOS**:
 
@@ -235,18 +216,9 @@ All tests with parallelization by methods verify the following:
 
 #### **PTP-TC-4**: Parallel by methods mode with parallel test suites using a non-parallel data provider but no dependencies and no factories.
 
-1. That the suites are run in parallel, but that their tests are run sequentially
-2. That the test methods in the tests for each suite are executed in parallel fashion according to their individual thread count limitations
-3. That when the number of suites executing in parallel reaches the specified suite thread pool size, that no additional suite-level threads are spawned until the number of suites executing in parallel drops below the specified suite thread pool size
-4. When the number of methods executing in parallel for a given suite reaches the specified thread count, that no additional method-level threads are spawned until the number of methods executing for that suite drops below its specified thread count
-5. That when the number of suites executing in parallel drops below the suite thread pool size and there are still suites in the queue, a new suite begins execution.
-6. That when thread count drops below the maximum for a given suite and there are still methods in the queue for that suite, a new method begins execution
-7. That suite-level and test-level events run in the same thread for each suite executing in parallel
-8. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-9. That different test methods and their associated listener events are executing in different threads 
-10. That separate threads in which suites execute are run in true parallel fashion and not in sequential order
-11. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
-12. That the methods are run for each data set given to them by the data provider in accordance with the thread count specified in parallel by methods mode. The data provider is NOT parallel, so each invocation of the method should in in the same thread.
+**VERIFIES**:
+
+That the methods are run for each data set given to them by the data provider in accordance with the thread count specified in parallel by methods mode. The data provider is NOT parallel, so each invocation of the method should in in the same thread.
 
 **SCENARIOS**:
 
@@ -263,14 +235,7 @@ All tests with parallelization by methods verify the following:
 
 **VERIFIES**:
 
-1. That all methods in one suite are executed before any methods in subsequent suites are executed
-2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
-3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
-4. That suite-level and test-level events run in the same thread
-5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-6. That different test methods and their associated listener events are executed in separate threads
-7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
-8. That the methods are run for each test class instance created by a factory in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
+That the methods are run for each test class instance created by a factory in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
 
 **SCENARIOS**:
 
@@ -288,18 +253,7 @@ All tests with parallelization by methods verify the following:
 
 **VERIFIES**:
 
-1. That the suites are run in parallel, but that their tests are run sequentially
-2. That the test methods in the tests for each suite are executed in parallel fashion according to their individual thread count limitations
-3. That when the number of suites executing in parallel reaches the specified suite thread pool size, that no additional suite-level threads are spawned until the number of suites executing in parallel drops below the specified suite thread pool size
-4. When the number of methods executing in parallel for a given suite reaches the specified thread count, that no additional method-level threads are spawned until the number of methods executing for that suite drops below its specified thread count
-5. That when the number of suites executing in parallel drops below the suite thread pool size and there are still suites in the queue, a new suite begins execution.
-6. That when thread count drops below the maximum for a given suite and there are still methods in the queue for that suite, a new method begins execution
-7. That suite-level and test-level events run in the same thread for each suite executing in parallel
-8. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-9. That different test methods and their associated listener events are executing in different threads 
-10. That separate threads in which suites execute are run in true parallel fashion and not in sequential order
-11. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
-12. That the methods are run for each test class instance created by a factory in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
+That the methods are run for each test class instance created by a factory in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
 
 **SCENARIOS**:
 
@@ -317,15 +271,8 @@ All tests with parallelization by methods verify the following:
 
 **VERIFIES**:
 
-1. That all methods in one suite are executed before any methods in subsequent suites are executed
-2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
-3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
-4. That suite-level and test-level events run in the same thread
-5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-6. That different test methods and their associated listener events are executed in separate threads
-7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
-8. That the methods are run for each test class instance created by a factory for each data set given by the data provider in accordance with the thread count specified in parallel by methods mode
-9. That methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
+1. That the methods are run for each test class instance created by a factory for each data set given by the data provider in accordance with the thread count specified in parallel by methods mode
+2. That methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
 
 **SCENARIOS**:
 
@@ -344,19 +291,8 @@ All tests with parallelization by methods verify the following:
 
 **VERIFIES**:
 
-1. That the suites are run in parallel, but that their tests are run sequentially
-2. That the test methods in the tests for each suite are executed in parallel fashion according to their individual thread count limitations
-3. That when the number of suites executing in parallel reaches the specified suite thread pool size, that no additional suite-level threads are spawned until the number of suites executing in parallel drops below the specified suite thread pool size
-4. When the number of methods executing in parallel for a given suite reaches the specified thread count, that no additional method-level threads are spawned until the number of methods executing for that suite drops below its specified thread count
-5. That when the number of suites executing in parallel drops below the suite thread pool size and there are still suites in the queue, a new suite begins execution.
-6. That when thread count drops below the maximum for a given suite and there are still methods in the queue for that suite, a new method begins execution
-7. That suite-level and test-level events run in the same thread for each suite executing in parallel
-8. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
-9. That different test methods and their associated listener events are executing in different threads 
-10. That separate threads in which suites execute are run in true parallel fashion and not in sequential order
-11. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
-12. That the methods are run for each test class instance created by a factory for each data set provided by the factory's data provider in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
-13. That separate threads are spawned for each method and data set, not that the method is run for each data set in a single thread.
+1. That the methods are run for each test class instance created by a factory for each data set provided by the factory's data provider in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
+2. That separate threads are spawned for each method and data set, not that the method is run for each data set in a single thread.
 
 **SCENARIOS**:
 
