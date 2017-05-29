@@ -127,7 +127,7 @@ There is a listener class implementation for the suite, test and test method lis
 
 ## Parallelization Test Cases
 
-### Simple Test cases for parallelization By methods
+### Simple Test cases for parallelization by methods
 
 In the simple parallelization test case, the following conditions apply:
 
@@ -136,6 +136,16 @@ In the simple parallelization test case, the following conditions apply:
     * NO ordering is specified
     * **`group-by-instances`** is NOT set
     * There are no method exclusions
+
+All tests with parallelization by methods verify the following:
+
+1. If test suites are sequential, all methods in one suite are executed before any methods in subsequent suites are executed
+2. When the number of threads reaches the specified thread count, that no additional threads are spawned until the thread count drops
+3. That when thread count drops below the maximum and there are still methods in the queue, a new method begins execution.
+4. If test suites are sequential, that suite-level and test-level events run in the same thread
+5. That method-level events (method listener events in addition to the execution of the body of the test method) occur in the same thread for a given method in a given test class instance
+6. That different test methods and their associated listener events are executed in separate threads
+7. The separate threads in which test methods execute are run in true parallel fashion and not in sequential order
 
 #### **PTP-TC-1**: Parallel by methods mode with sequential test suites, no dependencies and no factories or data providers.
 
