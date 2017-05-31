@@ -36,13 +36,8 @@ This test matrix breaks down each of the parallelization use cases into fine-gra
 
 **Test Case ID** | **Suite execution mode** | **Data Provider (Non-Parallel)** | **Factory** | **Dependencies**|
 -----------------| -------------------------| ------------------| ------------| ----------------|
-**PTP-TC-9**| Sequential | No | No | Method |   
-**PTP-TC-10**| Sequential | No | No | Intra-class group | 
-**PTP-TC-11**| Sequential | No | No | Inter-class group | 
-**PTP-TC-12**| Sequential | No | No | Intra-class meta group | 
-**PTP-TC-13**| Sequential | No | No | Inter-class meta group | 
-**PTP-TC-14**| Sequential | No | No | Inter-suite group | 
-**PTP-TC-15**| Sequential | No | No | Inter-suite meta group | 
+**PTP-TC-9**| Sequential | No | No | Method, Intra-class group, Inter-class group |   
+**PTP-TC-12**| Sequential | No | No | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
 **PTP-TC-16**| Parallel | No | No | Method |   
 **PTP-TC-17**| Parallel | No | No | Intra-class group | 
 **PTP-TC-18**| Parallel | No | No | Inter-class group | 
