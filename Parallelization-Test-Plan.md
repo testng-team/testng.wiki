@@ -50,7 +50,6 @@ This test matrix breaks down each of the parallelization use cases into fine-gra
 **PTP-TC-20**| Parallel  | No | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
 **PTP-TC-21**| Sequential | Yes | Yes | Method, Intra-class group, Inter-class group |    
 **PTP-TC-22**| Sequential | Yes | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
-
 **PTP-TC-23**| Parallel | Yes | Yes | Method, Intra-class group, Inter-class group |    
 **PTP-TC-24**| Parallel  | Yes | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
 
