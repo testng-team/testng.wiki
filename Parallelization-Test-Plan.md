@@ -37,28 +37,13 @@ This test matrix breaks down each of the parallelization use cases into fine-gra
 **Test Case ID** | **Suite execution mode** | **Data Provider (Non-Parallel)** | **Factory** | **Dependencies**|
 -----------------| -------------------------| ------------------| ------------| ----------------|
 **PTP-TC-9**| Sequential | No | No | Method, Intra-class group, Inter-class group |   
-**PTP-TC-12**| Sequential | No | No | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
-**PTP-TC-16**| Parallel | No | No | Method |   
-**PTP-TC-17**| Parallel | No | No | Intra-class group | 
-**PTP-TC-18**| Parallel | No | No | Inter-class group | 
-**PTP-TC-19**| Parallel | No | No | Intra-class meta group | 
-**PTP-TC-20**| Parallel | No | No | Inter-class meta group | 
-**PTP-TC-21**| Parallel | No | No | Inter-suite group | 
-**PTP-TC-22**| Parallel | No | No | Inter-suite meta group | 
-**PTP-TC-23**| Sequential | Yes | No | Method |    
-**PTP-TC-24**| Sequential | Yes | No | Intra-class group | 
-**PTP-TC-25**| Sequential | Yes | No | Inter-class group | 
-**PTP-TC-26**| Sequential | Yes | No | Intra-class meta group | 
-**PTP-TC-27**| Sequential | Yes | No | Inter-class meta group | 
-**PTP-TC-28**| Sequential | Yes | No | Inter-suite group | 
-**PTP-TC-29**| Sequential | Yes | No | Inter-suite meta group | 
-**PTP-TC-30**| Parallel | Yes | No | Method |    
-**PTP-TC-31**| Parallel  | Yes | No | Intra-class group | 
-**PTP-TC-32**| Parallel  | Yes | No | Inter-class group | 
-**PTP-TC-33**| Parallel  | Yes | No | Intra-class meta group | 
-**PTP-TC-34**| Parallel  | Yes | No | Inter-class meta group | 
-**PTP-TC-35**| Parallel  | Yes | No | Inter-suite group | 
-**PTP-TC-36**| Parallel  | Yes | No | Inter-suite meta group | 
+**PTP-TC-10**| Sequential | No | No | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
+**PTP-TC-11**| Parallel | No | No | Method, Intra-class group, Inter-class group |   
+**PTP-TC-12**| Parallel | No | No | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
+**PTP-TC-13**| Sequential | Yes | No | Method, Intra-class group, Inter-class group |    
+**PTP-TC-14**| Sequential | Yes | No | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
+**PTP-TC-15**| Parallel | Yes | No | Method, Intra-class group, Inter-class group |    
+**PTP-TC-16**| Parallel  | Yes | No | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
 **PTP-TC-37**| Sequential | No | Yes | Method |    
 **PTP-TC-38**| Sequential | No | Yes | Intra-class group | 
 **PTP-TC-39**| Sequential | No | Yes | Inter-class group | 
