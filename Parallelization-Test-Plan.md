@@ -44,14 +44,10 @@ This test matrix breaks down each of the parallelization use cases into fine-gra
 **PTP-TC-14**| Sequential | Yes | No | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
 **PTP-TC-15**| Parallel | Yes | No | Method, Intra-class group, Inter-class group |    
 **PTP-TC-16**| Parallel  | Yes | No | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
-**PTP-TC-17**| Sequential | No | Yes | Method, Intra-class group, Inter-class group |    
-**PTP-TC-18**| Sequential | No | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
-**PTP-TC-19**| Parallel | No | Yes | Method, Intra-class group, Inter-class group |    
-**PTP-TC-20**| Parallel  | No | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
-**PTP-TC-21**| Sequential | Yes | Yes | Method, Intra-class group, Inter-class group |    
-**PTP-TC-22**| Sequential | Yes | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
-**PTP-TC-23**| Parallel | Yes | Yes | Method, Intra-class group, Inter-class group |    
-**PTP-TC-24**| Parallel  | Yes | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
+**PTP-TC-17**| Sequential | Yes | Yes | Method, Intra-class group, Inter-class group |    
+**PTP-TC-18**| Sequential | Yes | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
+**PTP-TC-19**| Parallel | Yes | Yes | Method, Intra-class group, Inter-class group |    
+**PTP-TC-20**| Parallel  | Yes | Yes | Intra-class meta group, Inter-class meta group, Inter-suite meta group,  Inter-suite meta group | 
 
 ## Testing methodology
 
