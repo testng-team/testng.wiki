@@ -41,8 +41,7 @@
 * pdf: [PDF report plugin for TestNG](https://github.com/uttesh/pdfngreport)
 * html: [HTML/XML reporting plugin for TestNG](https://github.com/dwdyer/reportng)
 * html/selenium: [Open-Source Reports API for Java](https://github.com/anshooarora/extentreports)
-* xslt: [Pretty Reports for TestNG](https://github.com/prash-akella/reporty-ng)
-* xslt: [TestNG Results Parser](https://github.com/tupilabs/testng-parser)
+* xslt: [Pretty Reports for TestNG](https://github.com/prash-akella/reporty-ng) / [TestNG Results Parser](https://github.com/tupilabs/testng-parser)
 * testng/selenium: [Graphical TestNG Reporting](http://automationtestingutilities.blogspot.fr/p/reporting.html)
 * video: [Video Recorder for UI Tests](https://github.com/SergeyPirogov/video-recorder-java)
 
