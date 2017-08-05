@@ -37,7 +37,7 @@
 
 * logback: [Appender for TestNG Reporter](https://github.com/sbabcoc/logback-testng)
 * json: [QAF Reporter](https://qmetry.github.io/qaf/latest/qaf_reporting.html)
-* dashboard: [Allure Framework](http://allure.qatools.ru/)
+* dashboard: [Allure Framework](http://allure.qatools.ru/) / [Report portail](http://reportportal.io/#documentation/Test-framework-integration%3Etestng)
 * pdf: [PDF report plugin for TestNG](https://github.com/uttesh/pdfngreport)
 * html: [HTML/XML reporting plugin for TestNG](https://github.com/dwdyer/reportng)
 * html/selenium: [Open-Source Reports API for Java](https://github.com/anshooarora/extentreports)
