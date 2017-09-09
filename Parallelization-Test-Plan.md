@@ -254,7 +254,7 @@ That the methods are run for each test class instance created by a factory in ac
     * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution
     * The expectation is that threads will be spawned for each test method that executes just as they would if there were no factories and test suites simply used the default mechanism for instantiating single instances of the test classes.
 
-#### **PTP-TC-9**: Parallel by methods mode with sequential test suites with no factories or data providers. There are method, intra-class group and inter-class group dependencies.
+#### **PTP-TC-9**: Parallel by methods mode with sequential test suites with no factories or data providers. There are method-on-method, intra-class group and inter-class group dependencies.
 
 **VERIFIES**:
 
