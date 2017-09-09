@@ -253,3 +253,22 @@ That the methods are run for each test class instance created by a factory in ac
     * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution.
     * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution
     * The expectation is that threads will be spawned for each test method that executes just as they would if there were no factories and test suites simply used the default mechanism for instantiating single instances of the test classes.
+
+#### **PTP-TC-9**: Parallel by methods mode with sequential test suites with no factories or data providers. There are method, intra-class group and inter-class group dependencies.
+
+**VERIFIES**:
+
+1. That the methods are run for each test class instance created by a factory for each data set provided by the factory's data provider in accordance with the thread count specified in parallel by methods mode, and that methods in one instance do not wait for methods in another instance to complete before they execute if the thread count is less than the maximum.
+2. That separate threads are spawned for each method and data set, not that the method is run for each data set in a single thread.
+
+**SCENARIOS**:
+
+1. Three suites with 1, 2 and 3 tests respectively. One suite with two tests has a test consisting of a single test class without a factory while the other shall consist of test classes with factories using data providers with varying numbers of data sets. One suite shall consist of a single test with multiple test classes with factories using data providers with varying numbers of data sets. One suite shall have multiple tests with multiple classes, none of which use a factory.
+
+    * The suite thread pool is 2, so one suite will have to wait for one of the others to complete execution before it can begin execution
+    * For one of the suites, the thread count and parallel mode are specified at the suite level
+    * For one of the suites, the thread count and parallel mode are specified at the test level
+    * For one of the suites, the parallel mode is specified at the suite level, and the thread counts are specified at the test level (thread counts for each test differ)
+    * The thread count is less than the number of test methods for the tests in two of the suites, so some methods will have to wait for the active thread count to drop below the maximum thread count before they can begin execution.
+    * The thread count is more than the number of test methods for the tests in one of the suites, ensuring that none of the methods in that suite should have to wait for any other method to complete execution
+    * The expectation is that threads will be spawned for each test method that executes just as they would if there were no factories and test suites simply used the default mechanism for instantiating single instances of the test classes.
