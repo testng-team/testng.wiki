@@ -33,6 +33,9 @@
 * Dagger: [dagger-testng](https://github.com/jinahya/dagger-testng)
 * HK2: [hk2-testng](https://java.net/projects/hk2/sources/git/show/hk2-testing/hk2-testng)
 
+## Listener
+* [Listener chain](https://github.com/sbabcoc/listener-chain)
+
 ## Reporters / Loggers
 
 * logback: [Appender for TestNG Reporter](https://github.com/sbabcoc/logback-testng)
