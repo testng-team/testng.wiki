@@ -37,7 +37,8 @@
 * [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation):  
   * ListenerChain - Ordered invocation of chained listeners
   * ArtifactCollector - Capture client-specified artifacts when tests fail
-  * ExecutionFlowController - propagates test result attributes: [_before_ method] → [test method] → [_after_ method]
+  * ExecutionFlowController - propagates test result attributes:  
+    [_before_ method] → [test method] → [_after_ method]
 
 ## Reporters / Loggers
 
