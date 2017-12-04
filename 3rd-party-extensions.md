@@ -92,7 +92,7 @@
 * [Selenide](http://selenide.org)
 * [BrowserStack](https://github.com/browserstack/testng-browserstack)
 * [testIT WebTester](https://github.com/testIT-WebTester)
-* [Selenium Foundation](https://github.com/Nordstrom/Selenium-Foundation) protects your automation from the dreaded StaleElementReferenceException
+* [Selenium Foundation](https://github.com/Nordstrom/Selenium-Foundation) protects your automation from StaleElementReferenceException
 * [Selenium3 Foundation](https://github.com/Nordstrom/Selenium3-Foundation) does the same for Selenium 3
 
 # And maybe more...
