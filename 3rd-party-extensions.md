@@ -34,7 +34,10 @@
 * HK2: [hk2-testng](https://java.net/projects/hk2/sources/git/show/hk2-testing/hk2-testng)
 
 ## Listener
-* [Listener chain](https://github.com/sbabcoc/listener-chain)
+* [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation):  
+  * ListenerChain - Ordered invocation of chained listeners
+  * ArtifactCollector - Capture client-specified artifacts when tests fail
+  * ExecutionFlowController - propagates test result attributes: [_before_ method] → [test method] → [_after_ method]
 
 ## Reporters / Loggers
 
