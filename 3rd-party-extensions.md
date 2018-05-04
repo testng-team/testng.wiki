@@ -51,6 +51,7 @@
 * xslt: [Pretty Reports for TestNG](https://github.com/prash-akella/reporty-ng) / [TestNG Results Parser](https://github.com/tupilabs/testng-parser)
 * testng/selenium: [Graphical TestNG Reporting](http://automationtestingutilities.blogspot.fr/p/reporting.html)
 * video: [Video Recorder for UI Tests](https://github.com/SergeyPirogov/video-recorder-java)
+* extensible artifact capture: [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation) 
 
 ## Data provider extension
 
@@ -79,6 +80,14 @@
 ## Integration test
 
 * [Citrus Framework](http://citrusframework.org/)
+
+## Automatic retry
+
+* extensible retry manager: [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation)
+
+## Method timeout
+
+* method timeout management: [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation)
 
 ## Need mocks?
 
