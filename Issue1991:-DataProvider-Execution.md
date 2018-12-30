@@ -313,4 +313,4 @@ Configuration Failures: 0, Skips: 1
 
 Note:
 * Red and White PASSED but not show in test result. 
-* Only one instance of test class is created as you saw the hashCode is the same.
+* Only one instance of test class is created as you saw the hashCode values are the same for Red and White.
