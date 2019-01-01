@@ -1,15 +1,5 @@
 This wiki page is to explain the [Issue 1991](https://github.com/cbeust/testng/issues/1991).
 
-#7.0.0-beta1
-## Demo Source Code
-```
-
-```
-
-## Test Result 1: SKIPPED_COLOR is Red
-## Test Result 2: SKIPPED_COLOR is White
-## Test Result 3: SKIPPED_COLOR is Black
-
 # 6.14.3
 ## Demo Source Code
 
