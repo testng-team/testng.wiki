@@ -1,6 +1,17 @@
 This wiki page is to explain the [Issue 1991](https://github.com/cbeust/testng/issues/1991).
 
-# Demo Source Code
+#7.0.0-beta1
+## Demo Source Code
+```
+
+```
+
+## Test Result 1: SKIPPED_COLOR is Red
+## Test Result 2: SKIPPED_COLOR is White
+## Test Result 3: SKIPPED_COLOR is Black
+
+# 6.14.3
+## Demo Source Code
 
 ```
 package org.testng.forum;
@@ -36,7 +47,7 @@ public class DataProviderTest {
 }
 ```
 
-# Test Result 1: SKIPPED_COLOR is Red
+## Test Result 1: SKIPPED_COLOR is Red
 
 <pre>
 [RemoteTestNG] detected TestNG version 6.14.3
@@ -158,7 +169,7 @@ Configuration Failures: 0, Skips: 1
 Note:
 * White and Black are not skipped actually, but the tests are marked as skipped because of Red - that's not reasonable.
 
-# Test Result 2: SKIPPED_COLOR is White
+## Test Result 2: SKIPPED_COLOR is White
 
 <pre>
 
@@ -253,7 +264,7 @@ Note:
 * Red PASSED but not show in result report. 
 * Black is not skipped but the test is marked as skipped due to White.
 
-# Test Result 3: SKIPPED_COLOR is Black
+## Test Result 3: SKIPPED_COLOR is Black
 
 <pre>
 [RemoteTestNG] detected TestNG version 6.14.3
