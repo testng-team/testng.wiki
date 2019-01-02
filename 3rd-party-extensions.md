@@ -43,6 +43,7 @@
     * attaches retry analyzers via the service loader
     * assigns global per-method timeout interval
     * enables class-specific method interception
+* [JIRA Known issue](https://github.com/orshachar/known-issue)
 
 ## Reporters / Loggers
 
