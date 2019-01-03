@@ -1,9 +1,9 @@
 This wiki page is to explain the [Issue 1991](https://github.com/cbeust/testng/issues/1991).
 
 ## Demo Source Code
-https://github.com/wengm/testng-training/blob/master/basic/src/test/java/org/testng/forum/i1991/DataProviderTest.java
-https://github.com/wengm/testng-training/blob/master/basic/src/suites/forum/i1991.xml
-https://github.com/wengm/testng-training/blob/master/basic/src/test/java/org/testng/forum/RunTestNg.java
+* https://github.com/wengm/testng-training/blob/master/basic/src/test/java/org/testng/forum/i1991/DataProviderTest.java
+* https://github.com/wengm/testng-training/blob/master/basic/src/suites/forum/i1991.xml
+* https://github.com/wengm/testng-training/blob/master/basic/src/test/java/org/testng/forum/RunTestNg.java
 
 
 ## Test Result:
