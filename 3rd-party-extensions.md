@@ -78,6 +78,7 @@
 
 ## BDD
 
+* [QAF-BDD](https://qmetry.github.io/qaf/latest/bdd-syntax.html) - Pure TestNG implementation for BDD including Gherkin
 * [JBehave](http://jbehave.org/)
 * [Cucumber JVM](https://cucumber.io/) - https://github.com/igniteram/testng-cucumber
 * [JGiven](http://jgiven.org/)
