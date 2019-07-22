@@ -8,7 +8,7 @@ https://github.com/wengm/testng-training/blob/master/basic/src/suites/forum/i549
 6.10 - 7.0.0-beta7
 
 # Expected Behavior
-beforeTc1() is not executed at all because it belongs to the group S1 and the test method testTc1 belong to that group is not executed at all.
+beforeTc1(), afterTc1() are not executed at all because it belongs to the group S1 and the test method testTc1 belong to that group is not executed at all.
 
 # Why it's expected
 The Javadoc of the groups attribute says:
@@ -32,4 +32,7 @@ The Javadoc in 7.0.0-beta7 is still a bit confused. However, if let me guess, it
 
 # Actual Behavior
 
-Even the groups is not selectd to run, @BeforeMethod still run.
+Even the test methods of the group in the attribute groups is NOT selectd to run, @BeforeMethod belong that group still run.
+
+# Solution or Workaround
+From [7.0.0-beta7](https://github.com/cbeust/testng/releases/tag/7.0.0-beta7), Use **onlyForGroups** attribute if you want Before and After methods only run for the specific test method.
