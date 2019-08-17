@@ -1,5 +1,7 @@
 Can anyone provide links to a road map for TestNG, and some release notes or feature introduction to the 6.8.x? Thanks. 
 
+I am curious about the plans to release 7.0 stable version. Do we have any planned date yet?
+
 # Need help?
 * [Google group](http://groups.google.com/group/testng-users)
 * [StackOverflow](http://stackoverflow.com/questions/tagged/testng)
