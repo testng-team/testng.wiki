@@ -83,6 +83,9 @@
 * [Cucumber JVM](https://cucumber.io/) - https://github.com/igniteram/testng-cucumber
 * [JGiven](http://jgiven.org/)
 
+## Performance
+* [QuickPerf](https://github.com/quick-perf/quickperf/): quickly evaluate some performance properties
+
 ## Integration test
 
 * [Citrus Framework](http://citrusframework.org/)
