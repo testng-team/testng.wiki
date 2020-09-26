@@ -567,6 +567,19 @@ Caused by: java.net.ConnectException: Förbindelsen förvägrad (Connection refu
 
 * Configuration methods executed differently:
 <source lang="xml">
+<version> 7.3.0</version>
+        <test-method is-config="true" signature="setupOrgMatching()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@f0f2775]" started-at="2020-09-26T23:36:54 CEST" name="setupOrgMatching" finished-at="2020-09-26T23:36:54 CEST" duration-ms="11" status="PASS">
+        </test-method> <!-- setupOrgMatching -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@f0f2775]" started-at="2020-09-26T23:36:54 CEST" name="beforeMethod" finished-at="2020-09-26T23:36:54 CEST" duration-ms="29" status="PASS">
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="testGetHeartbeat()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@f0f2775]" started-at="2020-09-26T23:36:54 CEST" name="testGetHeartbeat" finished-at="2020-09-26T23:36:56 CEST" duration-ms="2363" status="FAIL">
+        </test-method> <!-- testGetHeartbeat -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@f0f2775]" started-at="2020-09-26T23:36:56 CEST" name="afterMethod" finished-at="2020-09-26T23:36:56 CEST" duration-ms="8" status="PASS">
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="cleanup()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@f0f2775]" started-at="2020-09-26T23:36:56 CEST" name="cleanup" finished-at="2020-09-26T23:36:56 CEST" duration-ms="1" status="PASS">
+        </test-method> <!-- cleanup -->
+
+
 <version> 7.1.0</version>
         <test-method is-config="true" signature="setupOrgMatching()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@6e38921c]" started-at="2020-09-26T22:12:44 CEST" name="setupOrgMatching" finished-at="2020-09-26T22:12:44 CEST" duration-ms="17" status="PASS">
         </test-method> <!-- setupOrgMatching -->
