@@ -450,3 +450,32 @@ Caused by: java.net.ConnectException: Förbindelsen förvägrad (Connection refu
 </testng-results>
 
 </source>
+
+* Configuration methods executed differently:
+<code>
+// 7.1.0
+wenijinew@localhost (demo/demo-integration)  > grep test-method /repo/wenijinew/csi.pc/debug/testng-output/3d941739/testng-results.xml | grep -v 'is-config="true"'
+        </test-method> <!-- setupOrgMatching -->
+        </test-method> <!-- afterMethod -->
+        </test-method> <!-- beforeMethod -->
+        </test-method> <!-- cleanup -->
+        </test-method> <!-- beforeMethod -->
+        </test-method> <!-- setupOrgMatching -->
+        <test-method signature="testGetHeartbeat()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@6e38921c]" started-at="2020-09-26T22:12:44 CEST" name="testGetHeartbeat" finished-at="2020-09-26T22:12:44 CEST" duration-ms="0" status="SKIP">
+        </test-method> <!-- testGetHeartbeat -->
+        </test-method> <!-- afterMethod -->
+        </test-method> <!-- beforeMethod -->
+        </test-method> <!-- cleanup -->
+        </test-method> <!-- setupOrgMatching -->
+        </test-method> <!-- afterMethod -->
+        </test-method> <!-- cleanup -->
+
+// 6.8.8
+wenijinew@localhost (demo/demo-integration)  > grep test-method /repo/wenijinew/csi.pc/debug/testng-output/5b5c1024/testng-results.xml | grep -v 'is-config="true"'
+        </test-method> <!-- setupOrgMatching -->
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="testGetHeartbeat()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@19d481b]" started-at="2020-09-26T23:03:31Z" name="testGetHeartbeat" finished-at="2020-09-26T23:03:33Z" duration-ms="1634" status="FAIL">
+        </test-method> <!-- testGetHeartbeat -->
+        </test-method> <!-- afterMethod -->
+        </test-method> <!-- cleanup -->
+</code>
