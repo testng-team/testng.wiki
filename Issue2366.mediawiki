@@ -97,7 +97,7 @@ package com.example.demo.integration.suite;
 
 </source>
 
-* Test Result
+* Test Result - TestNG 7.1.0
 
 <source lang="xml">
 <?xml version="1.0" encoding="UTF-8"?>
