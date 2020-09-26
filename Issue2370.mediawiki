@@ -1,4 +1,4 @@
-This wiki page is to explain the [Issue 2370](https://github.com/cbeust/testng/issues/2370).
+This wiki page is to explain the [[Issue 2370|https://github.com/cbeust/testng/issues/2370]].
 
 * Test Classes:
 
