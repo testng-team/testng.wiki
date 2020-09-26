@@ -1,4 +1,103 @@
-Test Result:
+* Test Classes
+<source lang="java">
+package com.example.demo.integration.suite;                                                                                                                                                                                                                 
+  
+  import com.example.demo.integration.util.DemoClient;
+  import org.testng.Assert;
+  import org.testng.ITestResult;
+  import org.testng.annotations.*;
+  
+  import javax.ws.rs.core.Response;
+  import java.lang.reflect.Method;
+  
+  @Test(groups = "acceptance")
+  public class EndpointsTest {
+      private final long startTime = System.currentTimeMillis();
+      private DemoClient demoClient = new DemoClient();
+  
+      @BeforeClass
+      public void setupOrgMatching() {
+          System.out.printf("Starting %s...\n", this.getClass().getSimpleName());
+      }
+  
+      @BeforeMethod(alwaysRun = true)
+      public void beforeMethod(Method method) {
+          System.out.println("Begin " + method.getName() + "...");
+      }   
+  
+      @AfterMethod(alwaysRun = true)
+      public void afterMethod(ITestResult result) {
+          System.out.println(result);
+          System.out.println(result.getMethod);
+          System.out.println("End " + result.getMethod().getMethodName());
+      }
+  
+      @AfterClass(alwaysRun = true)
+      public void cleanup() {
+          System.out.printf("Finished %s in %s ms\n", this.getClass().getSimpleName(), (System.currentTimeMillis() - startTime));
+      }   
+  
+      @Test
+      public void testGetHeartbeat() {
+          Response response = demoClient.heartbeat();
+  
+          Assert.assertEquals(response.getStatus(), 204);
+      }
+  
+      @Test(groups = "fragile")
+      public void testGetHeartbeatSkipped() {
+          System.out.print("Executed a test that should be skipped");
+      }   
+  }
+
+  package com.example.demo.integration.suite;
+  
+  import com.example.demo.integration.util.DemoClient;
+  import org.testng.Assert;
+  import org.testng.annotations.Test;
+  
+  import javax.ws.rs.core.Response;
+  
+  public class EndpointsErrorTest {
+      private DemoClient demoClient = new DemoClient();
+  
+      @Test
+      public void testGetHeartbeat() {
+          Response response = demoClient.heartbeatPost();
+  
+          Assert.assertEquals(response.getStatus(), 405);
+      }                                                                                                                                                                                                                                                       
+  }
+
+</source>
+
+* Test Suite
+<source lang="xml">
+  <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+  <suite name="Demo Integration Test Suite" verbose="1">
+  
+      <test name="Demo Integration Tests" parallel="methods" thread-count="4">                                                                                                                                                                                
+          <groups>
+              <run>
+                  <!-- to exclude a test from Acceptance test run, add test to one of these groups -->
+                  <exclude name="fragile"/>
+                  <exclude name="load"/>
+  
+                  <!-- This testuite will only run tests that belong to the 'acceptance' group -->
+                  <include name="acceptance"/>
+              </run>
+          </groups>
+  
+          <classes>
+              <class name="com.example.demo.integration.suite.EndpointsTest"/>
+              <class name="com.example.demo.integration.suite.EndpointsErrorTest"/>
+          </classes>
+      </test>
+  </suite>
+
+</source>
+
+* Test Result
 
 <source lang="xml">
 <?xml version="1.0" encoding="UTF-8"?>
