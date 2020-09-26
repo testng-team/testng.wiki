@@ -1,4 +1,4 @@
-This wiki page is to explain the [[Issue 2370|https://github.com/cbeust/testng/issues/2370]]. The issue is not produced.
+This wiki page is to explain the [[Issue 2370|https://github.com/cbeust/testng/issues/2370]]. The issue is not produced with 6.14.3.
 
 * Test Classes:
 
