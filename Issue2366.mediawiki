@@ -335,3 +335,116 @@ at java.base/java.lang.Thread.run(Thread.java:834)
   </suite> <!-- Demo Integration Test Suite -->
 </testng-results>
 </source>
+
+* Test Result - TestNG 6.8.8
+
+<source lang="xml">
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2020-09-26T21:03:31Z" name="Demo Integration Test Suite" finished-at="2020-09-26T21:03:33Z" duration-ms="1763">
+    <groups>
+      <group name="acceptance">
+        <method signature="EndpointsTest.testGetHeartbeat()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@19d481b]" name="testGetHeartbeat" class="com.example.demo.integration.suite.EndpointsTest"/>
+      </group> <!-- acceptance -->
+    </groups>
+    <test started-at="2020-09-26T21:03:31Z" name="Demo Integration Tests" finished-at="2020-09-26T21:03:33Z" duration-ms="1763">
+      <class name="com.example.demo.integration.suite.EndpointsTest">
+        <test-method is-config="true" signature="setupOrgMatching()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@19d481b]" started-at="2020-09-26T23:03:31Z" name="setupOrgMatching" finished-at="2020-09-26T23:03:31Z" duration-ms="51" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupOrgMatching -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@19d481b]" started-at="2020-09-26T23:03:31Z" name="beforeMethod" finished-at="2020-09-26T23:03:31Z" duration-ms="32" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.example.demo.integration.suite.EndpointsTest.testGetHeartbeat()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="testGetHeartbeat()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@19d481b]" started-at="2020-09-26T23:03:31Z" name="testGetHeartbeat" finished-at="2020-09-26T23:03:33Z" duration-ms="1634" status="FAIL">
+          <exception class="javax.ws.rs.ProcessingException">
+            <message>
+              <![CDATA[java.net.ConnectException: Förbindelsen förvägrad (Connection refused)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[javax.ws.rs.ProcessingException: java.net.ConnectException: Förbindelsen förvägrad (Connection refused)
+	at org.glassfish.jersey.client.internal.HttpUrlConnector.apply(HttpUrlConnector.java:261)
+	at org.glassfish.jersey.client.ClientRuntime.invoke(ClientRuntime.java:296)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$invoke$1(JerseyInvocation.java:623)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:205)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:390)
+	at org.glassfish.jersey.client.JerseyInvocation.invoke(JerseyInvocation.java:621)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.method(JerseyInvocation.java:404)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.get(JerseyInvocation.java:300)
+	at com.example.demo.integration.util.DemoClient.get(DemoClient.java:53)
+	at com.example.demo.integration.util.DemoClient.heartbeat(DemoClient.java:73)
+	at com.example.demo.integration.suite.EndpointsTest.testGetHeartbeat(EndpointsTest.java:38)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:84)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:714)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:901)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1231)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:127)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:111)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:834)
+Caused by: java.net.ConnectException: Förbindelsen förvägrad (Connection refused)
+	at java.base/java.net.PlainSocketImpl.socketConnect(Native Method)
+	at java.base/java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:399)
+	at java.base/java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:242)
+	at java.base/java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:224)
+	at java.base/java.net.Socket.connect(Socket.java:609)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:177)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:474)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:569)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:242)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:341)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:362)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1253)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1187)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1081)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1015)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1592)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1520)
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:527)
+	at org.glassfish.jersey.client.internal.HttpUrlConnector._apply(HttpUrlConnector.java:367)
+	at org.glassfish.jersey.client.internal.HttpUrlConnector.apply(HttpUrlConnector.java:259)
+	... 25 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- javax.ws.rs.ProcessingException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetHeartbeat -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@19d481b]" started-at="2020-09-26T23:03:33Z" name="afterMethod" finished-at="2020-09-26T23:03:33Z" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testGetHeartbeat status=FAILURE method=EndpointsTest.testGetHeartbeat()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@19d481b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="cleanup()[pri:0, instance:com.example.demo.integration.suite.EndpointsTest@19d481b]" started-at="2020-09-26T23:03:33Z" name="cleanup" finished-at="2020-09-26T23:03:33Z" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanup -->
+      </class> <!-- com.example.demo.integration.suite.EndpointsTest -->
+    </test> <!-- Demo Integration Tests -->
+  </suite> <!-- Demo Integration Test Suite -->
+</testng-results>
+
+</source>
