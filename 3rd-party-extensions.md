@@ -108,6 +108,7 @@
 * [Fluentlenium](http://fluentlenium.org/)
 * [SeLion](http://paypal.github.io/SeLion/index.html)
 * [Selenide](http://selenide.org)
+* [LambdaTest](https://github.com/LambdaTest/Java-TestNG-Selenium)
 * [BrowserStack](https://github.com/browserstack/testng-browserstack)
 * [testIT WebTester](https://github.com/testIT-WebTester)
 * [Selenium Foundation](https://github.com/Nordstrom/Selenium-Foundation) protects your automation from StaleElementReferenceException
