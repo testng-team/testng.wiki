@@ -34,7 +34,7 @@
 * HK2: [hk2-testng](https://java.net/projects/hk2/sources/git/show/hk2-testing/hk2-testng)
 
 ## Listener
-* [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation):  
+* [TestNG Foundation](https://github.com/sbabcoc/TestNG-Foundation):  
   * ListenerChain - Ordered invocation of chained listeners
   * ArtifactCollector - Capture client-specified artifacts when tests fail
   * ExecutionFlowController 
@@ -57,7 +57,7 @@
 * xslt: [Pretty Reports for TestNG](https://github.com/prash-akella/reporty-ng) / [TestNG Results Parser](https://github.com/tupilabs/testng-parser)
 * testng/selenium: [Graphical TestNG Reporting](http://automationtestingutilities.blogspot.fr/p/reporting.html)
 * video: [Video Recorder for UI Tests](https://github.com/SergeyPirogov/video-recorder-java)
-* extensible artifact capture: [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation) 
+* extensible artifact capture: [TestNG Foundation](https://github.com/sbabcoc/TestNG-Foundation) 
 
 ## Data provider extension
 
@@ -93,11 +93,11 @@
 
 ## Automatic retry
 
-* extensible retry manager: [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation)
+* extensible retry manager: [TestNG Foundation](https://github.com/sbabcoc/TestNG-Foundation)
 
 ## Method timeout
 
-* method timeout management: [TestNG Foundation](https://github.com/Nordstrom/TestNG-Foundation)
+* method timeout management: [TestNG Foundation](https://github.com/sbabcoc/TestNG-Foundation)
 
 ## Need mocks?
 
@@ -112,7 +112,7 @@
 * [LambdaTest](https://github.com/LambdaTest/Java-TestNG-Selenium)
 * [BrowserStack](https://github.com/browserstack/testng-browserstack)
 * [testIT WebTester](https://github.com/testIT-WebTester)
-* [Selenium Foundation](https://github.com/Nordstrom/Selenium-Foundation) protects your automation from StaleElementReferenceException
+* [Selenium Foundation](https://github.com/sbabcoc/Selenium-Foundation) protects your automation from StaleElementReferenceException
 
 # And maybe more...
 On [OpenHUB](https://www.openhub.net/p?ref=homepage&query=testng).
