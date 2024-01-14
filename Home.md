@@ -12,7 +12,7 @@ Welcome! TestNG is a unit testing framework for the Java programming language in
 
 [[Announcements|http://groups.google.com/group/testng-announcements]]
 
-[[Documentation|http://testng.org/doc/documentation-main.html]]
+[[Documentation|https://testng.org/#_testng_documentation]]
 
 [[Google group|http://groups.google.com/group/testng-users]]
 
