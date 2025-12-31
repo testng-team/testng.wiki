@@ -44,6 +44,9 @@
     * assigns global per-method timeout interval
     * enables class-specific method interception
 * [JIRA Known issue](https://github.com/orshachar/known-issue)
+* [testng-annotations](https://github.com/cpjust/testng-annotations) contains additional annotations:
+  * Versions available on [Maven Central](https://central.sonatype.com/artifact/io.github.cpjust/testng-annotations/versions)
+  * `@ExcludeOnEnv` and `@IncludeOnEnv` - Filter which tests to run on specified environments.
 
 ## Reporters / Loggers
 
@@ -64,6 +67,11 @@
 * XML/CSV/Excel/Json/DB: [QMetry Automation Framework](https://qmetry.github.io/qaf/latest/maketest_data_driven.html)
 * csv/json: [test-data-provider](https://github.com/superproxy/test-data-provider)
 * Benerator: [Feed4TestNG](http://databene.org/feed4testng)
+* [testng-annotations](https://github.com/cpjust/testng-annotations) contains additional annotations:
+  * Versions available on [Maven Central](https://central.sonatype.com/artifact/io.github.cpjust/testng-annotations/versions)
+  * The following data provider annotations work almost the same as their JUnit counterparts:
+    * `@CsvSource`
+    * `@EmptySource`, `@NullSource`, `@NullAndEmptySource`, `@ValueSource`
 
 ## Testing on Mobile?
 
@@ -115,4 +123,4 @@
 * [Selenium Foundation](https://github.com/sbabcoc/Selenium-Foundation) protects your automation from StaleElementReferenceException
 
 # And maybe more...
-On [OpenHUB](https://www.openhub.net/p?ref=homepage&query=testng).
+On [OpenHUB](https://www.openhub.net/p?ref=homepage&query=testng).ng).
